@@ -214,6 +214,7 @@
   .gallery{padding:clamp(64px,10vw,120px) 0}
   .gal-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:clamp(8px,1.4vw,16px);margin-top:44px}
   .gal-grid figure{position:relative;overflow:hidden;background:var(--beige)}
+  .gal-grid picture{display:block;height:100%}
   .gal-grid img{width:100%;height:100%;object-fit:cover;transition:transform .9s cubic-bezier(.2,.7,.2,1)}
   .gal-grid figure:hover img{transform:scale(1.04)}
   .gal-grid .g1{grid-column:span 3;aspect-ratio:4/3}
