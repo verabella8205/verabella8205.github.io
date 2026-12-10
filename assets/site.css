@@ -186,6 +186,7 @@
     font-size:14px;color:rgba(244,239,230,.88);line-height:1.6;
   }
   .creds li i{font-family:var(--serif);font-style:normal;color:var(--gold);font-size:13px;letter-spacing:.08em;min-width:26px;padding-top:2px}
+  .creds li .cred-note{color:rgba(220,194,154,.82);font-size:12.5px;letter-spacing:.02em}
   @media (max-width:820px){
     .director .grid{grid-template-columns:1fr}
     .director figure{max-width:420px}
