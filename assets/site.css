@@ -97,14 +97,14 @@
   .hero::after{
     content:"";position:absolute;inset:0;z-index:1;
     background:
-      linear-gradient(180deg,rgba(16,22,32,.34) 0%,rgba(16,22,32,.12) 32%,rgba(16,22,32,.62) 74%,rgba(16,22,32,.86) 100%);
+      linear-gradient(180deg,rgba(16,22,32,.60) 0%,rgba(16,22,32,.40) 26%,rgba(16,22,32,.55) 52%,rgba(16,22,32,.80) 76%,rgba(16,22,32,.93) 100%);
   }
   .hero-inner{position:relative;z-index:2;width:100%;padding:0 var(--pad) clamp(48px,7vw,84px);max-width:var(--wrap);margin:0 auto}
   .hero .eyebrow{color:#DCC29A}
   .hero h1{
     font-family:var(--serif);font-weight:300;
     font-size:clamp(30px,5.4vw,60px);line-height:1.26;letter-spacing:.01em;
-    margin:20px 0 0;max-width:19ch;text-wrap:balance;
+    margin:20px 0 0;max-width:26ch;text-wrap:balance;text-shadow:0 2px 24px rgba(12,17,26,.35);
   }
   .hero .en-sig{
     font-family:var(--serif);font-style:italic;font-weight:300;
